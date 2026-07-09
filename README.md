@@ -80,7 +80,7 @@ MySQL total rows: 1204551
 Mismatches      : 0
 ```
 
-## How it works
+## How it works?
 
 1. **Read metadata** — queries `INFORMATION_SCHEMA.COLUMNS`, primary-key constraints, and `sys.indexes` to learn every table's structure.
 2. **Create tables** — builds `CREATE TABLE` DDL with mapped types, primary keys, and `AUTO_INCREMENT`; retries with a `TEXT` fallback if MySQL rejects the row size.
